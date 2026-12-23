@@ -1,4 +1,4 @@
-const CACHE = 'cartoni-v9';
+const CACHE = 'cartoni-v10';
 const FILES = ['./', './index.html', './manifest.webmanifest', './apple-touch-icon.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
